@@ -1,0 +1,9 @@
+# Rendered on the front page by `{% include term-profile.html file="panurach.yaml" %}`.
+# Keys print in order; values are markdown (links work, `{:.dir}` adds the dir class).
+name: Teresa Panurach, PhD
+position: Research Software Engineer
+affiliation: US Naval Research Laboratory
+branch: Radio Astronomy Applications
+education: PhD, Astronomy and Astrophysics
+interests: large surveys, globular clusters, X-ray binaries, radio astronomy, high energy phenomena
+email: "[teresa.panurach.ctr@us.navy.mil](mailto:teresa.panurach.ctr@us.navy.mil)
